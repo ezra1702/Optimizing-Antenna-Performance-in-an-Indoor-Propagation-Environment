@@ -1,0 +1,18 @@
+# MATLAB
+*.asv
+*.m~
+*.autosave
+*.mex*
+
+# Simulink build and cache files
+slprj/
+*.slxc
+*.original
+codegen/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local tool settings
+.claude/settings.local.json
